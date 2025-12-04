@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+<body>
+    <script>
+        //1.object literal
+        let student ={
+            rollno:58,
+            name:"naitik",
+            marks:100,
+            intro:function(){
+                // console.log("the student with roll no."+student.rollno +"with the name"
+                //     +student.name+"has got marks"+student.marks);
+                 console.log(`the student with roll no. $   {student.rollno} with the name ${student.name} has got marks ${student.marks}`);
+                
+            }
+        }
+       console.log(student);
+       console.log(student.name);
+       console.log(student["name"]);
+       
+       let studentb= new Object();
+       studentb.rollno=34;
+       console.loa(studentb.rollno)
+
+       let studentc=object.create(student);
+       studentc.reg=4712;
+       console.log(studentc.marks)
+       
+
+    </script>
+</body>
+</html>

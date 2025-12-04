@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let studenta={
+            rollno:32,
+            name:"naitik",
+            marks:99,
+            intro:function(){
+               // console.log("the student with roll no"+ student.rollno +"with the name"+ student.name+"has got the marks"+student.marks);
+            // console.log(the student with roll no $(studenta.rollno) with the name $(studenta.name) has got the marks $(studenta.marks))
+
+            }
+                }
+        console.log(studenta)
+        console.log(studenta.name)
+        console.log(studenta["name"]);
+        
+        let studentb={
+            rollno:62,
+            name:"jaishal",
+            marks:43,
+            intro:function(){
+                 console.log(`the student with roll no $(studentb.rollno) with the name $(studentb.name) has got the marks $(studentb.marks)`)
+            }}
+        console.log(studentb)
+        console.log(studentb.name)
+        
+        //2.object construct
+        let studentc=new Object();
+        studentc.roll=34;
+        console.log(studentc.roll)
+
+        //3.object create
+        let studentd=Object.create(studenta);
+        studentd.reg=3457;
+        console.log(student.marks);
+
+        //4. function constructor
+        function student(rollno,name,marks){
+            this.rollno=rollno;
+            this.name=name;
+            this.marks=marks;
+        
+        }
+        let studente=new student(23,"wnfdjewn",90)
+        console.log(studentf.name);
+        let studentg=new student(76,"whvbcghwc",5647);
+
+        //5 class
+        class Student{
+
+            constructor(name,roll,reg){
+                this.rollno=rollno;
+                this.name=name;
+                this.reg=reg;
+            }
+        }
+        //6.factory function
+        function student(name,rollno,reg){
+            return{
+                rollno:rollno,
+                name:name,
+                reg:reg
+            }
+        }
+        let studenth = new student("gautam",21,64);
+        console.log(student.name);
+    </script>
+</body>
+</html>
